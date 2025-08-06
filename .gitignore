@@ -1,0 +1,45 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración del entorno
+.env
+.env.*   # Laravel y frameworks similares
+
+# Carpetas de dependencias (Composer)
+vendor/
+
+# Archivos de Composer (si se generan automáticamente)
+composer.lock
+
+# Archivos de logs
+*.log
+
+# Cachés de sesiones y plantillas
+cache/
+storage/
+storage/logs/
+storage/framework/
+storage/app/public/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de bases de datos locales
+*.sqlite
+*.sqlite3
+*.sql
+
+# Configuraciones locales de IDEs
+.vscode/
+.idea/
+nbproject/private/
+
+# Subidas de archivos (si no deben versionarse)
+uploads/
+public/uploads/
+storage/uploads/
+
+# Reportes de errores
+php_error.log
